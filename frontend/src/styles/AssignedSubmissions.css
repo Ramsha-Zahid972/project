@@ -1,0 +1,133 @@
+.as-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background: #f7fafc;
+  min-height: 100%;
+}
+
+.as-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.as-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+.as-error {
+  color: #b91c1c;
+  font-size: 14px;
+  background: #fee2e2;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.as-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.as-search input {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  width: 260px;
+}
+.as-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.as-filter select {
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.as-table-wrapper {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.as-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.as-table thead {
+  background: #f3f4f6;
+}
+.as-table th, .as-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #eef2f7;
+}
+.as-table th {
+  color: #374151;
+  font-weight: 600;
+}
+.as-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.as-empty {
+  text-align: center;
+  color: #6b7280;
+  padding: 24px;
+}
+
+.as-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 12px;
+}
+.as-badge.pending {
+  background: #fff7ed;
+  color: #9a3412;
+  border: 1px solid #fdba74;
+}
+.as-badge.completed {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
+.as-badge.in-review {
+  background: #eef2ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+}
+
+.as-btn {
+  height: 32px;
+  padding: 0 12px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.as-btn:hover {
+  background: #1d4ed8;
+}
+
+.as-loader {
+  margin: 60px auto;
+  width: max-content;
+  color: #374151;
+  font-weight: 600;
+}

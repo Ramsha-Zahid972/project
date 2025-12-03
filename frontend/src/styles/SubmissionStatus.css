@@ -1,0 +1,23 @@
+.status-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.status-card p {
+  margin-bottom: 12px;
+  color: #374151;
+}
+
+.status-card a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.status-card a:hover {
+  text-decoration: underline;
+}

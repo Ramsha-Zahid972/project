@@ -1,0 +1,36 @@
+.evaluation-container {
+  padding: 40px 60px;
+  background-color: #f1f5f9;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.evaluation-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.evaluation-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.evaluation-card:hover {
+  transform: translateY(-5px);
+}

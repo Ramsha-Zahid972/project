@@ -1,0 +1,137 @@
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("/images/hero-section-image.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  padding-left: 100px;
+}
+
+.hero-content {
+  max-width: 600px;
+  padding: 20px;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 .highlight {
+  color: #2563eb;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #4b5563;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* Buttons Layout */
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+  align-items: flex-start;
+}
+
+.btn {
+  padding: 14px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  min-width:200px;
+  text-align: center;
+}
+
+/* Team Button */
+.btn.primary {
+  background: #2563eb;
+  color: white;
+  box-shadow: 0px 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.btn.primary:hover {
+  background: #1e40af;
+}
+
+/* Evaluator Button */
+.btn.secondary {
+  border: 2px solid #2563eb;
+  color: #2563eb;
+  background: white;
+}
+
+.btn.secondary:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* Admin Button */
+.btn.tertiary {
+  color: #2563eb;
+  background: white;
+  text-decoration: none;
+  border: 2px solid #2563eb;
+   
+}
+
+.btn.tertiary:hover {
+  color: #1e40af;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-overlay {
+    justify-content: center;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+.features-section {
+  margin-top: 0px;
+  padding: 40px 20px;
+  background-color: #f0f6ff;
+}

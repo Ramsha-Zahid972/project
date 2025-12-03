@@ -1,0 +1,236 @@
+🔹 Admin Sidebar Links (Updated)
+
+Dashboard – System ka overview
+
+Manage Teams – Teams ki list dekhna, approve/reject karna, team details edit karna
+
+Manage Evaluators – Evaluators ki registration approve/reject, unka profile view/edit
+
+Assign Evaluators – Har team ke liye 3 evaluators assign karna
+
+Video Submissions – Saari team submissions dekhna, links verify karna
+
+Leaderboard – Top scoring teams ka overview aur ranking check karna
+
+Results Announcement – Final results publish karna aur interface par show karna
+
+Chat Support – Technical support ya participant queries handle karna
+
+Settings/Profile – Admin apna profile edit kar sake
+
+
+ {/* Profile Section */}
+        <div className="section">
+          <h3>Profile</h3>
+          <div className="dashboard-card">
+            <p><strong>Name:</strong> {profile.name}</p>
+            <p><strong>Email:</strong> {profile.email}</p>
+          </div>
+        </div>
+
+        {/* Team Management */}
+        <div className="section">
+          <h3>Team Management</h3>
+          <div className="dashboard-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Team Name</th>
+                  <th>Leader</th>
+                  <th>Email</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                {teams.map(team => (
+                  <tr key={team._id}>
+                    <td>{team.teamName}</td>
+                    <td>{team.teamLeader}</td>
+                    <td>{team.email}</td>
+                    <td>
+                      <button className="action-btn">View</button>
+                      <button className="action-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* Submission Management */}
+        <div className="section">
+          <h3>Submissions</h3>
+          <div className="dashboard-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Team</th>
+                  <th>Project Title</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                {submissions.map(sub => (
+                  <tr key={sub._id}>
+                    <td>{sub.teamName}</td>
+                    <td>{sub.projectTitle}</td>
+                    <td>{sub.status}</td>
+                    <td>
+                      <button className="action-btn">View</button>
+                      <button className="action-btn approve">Approve</button>
+                      <button className="action-btn reject">Reject</button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* Results / Leaderboard */}
+        <div className="section">
+          <h3>Results / Leaderboard</h3>
+          <div className="dashboard-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Team</th>
+                  <th>Score</th>
+                  <th>Rank</th>
+                </tr>
+              </thead>
+              <tbody>
+                {results.map((res, index) => (
+                  <tr key={res._id}>
+                    <td>{res.teamName}</td>
+                    <td>{res.score}</td>
+                    <td>{index + 1}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Registration Portal
+
+Teams online register karenge (maximum 5 members, minimum 1 member bhi ho sakta hai)
+
+Ek member team lead hoga
+
+Evaluators apna biodata (naam, address, phone, qualification, experience) de kar register ho sakte hain
+
+🔹 2. Admin Panel
+
+Admin puray system ko manage karega
+
+Evaluators ki registration approve karega
+
+Har team ke liye 3 evaluators assign karega
+
+🔹 3. Video Submission Portal
+
+Teams apna video link (Google Drive ya kisi aur platform ka) upload karenge
+
+Saath mein topic, learning outcomes aur video ki description submit karenge
+
+Deadline se pehle jitni baar chahein update kar sakte hain
+
+🔹 4. Automated Evaluation
+System automatically video submissions ko 3 evaluators ko assign karega
+
+Har evaluator 100 mein se marks dega
+
+Marks predefined criteria ke mutabiq honge
+
+🔹 5. Real-Time Feedback
+
+Teams apne scores, comments aur feedback dekh sakti hain
+
+Zarurat ho to video ya details improve kar ke dobara submit kar sakti hain
+
+🔹 6. Collaboration Tools (Chat Support)
+
+Teams technical team se chat karke issues solve kar sakti hain
+
+🔹 7. Score Tracker aur Leaderboard
+
+Teams apna progress track kar sakti hain
+
+Top teams ko leaderboard mein dikhaya jayega
+
+Average score 3 evaluators ke marks se calculate hoga
+
+🔹 8. Results Announcement
+
+Competition complete hone par results, average scores aur rankings platform par show honge
+
+Poora process transparent, automated aur organized hoga
+
+
+
+
+Team register sample:
+Sample 1
+•	Team Name: Code Crafters
+•	Team Leader Name: Ali Raza
+•	Email: ali.crafters@gmail.com
+•	Project Title: AI-Powered Chatbot for Student Support
+•	Password: Code@123
+Sample 2
+•	Team Name: Data Dynamos
+•	Team Leader Name: Hina Khan
+•	Email: hina.dynamos@gmail.com
+•	Project Title: Predictive Analytics for Student Performance
+•	Password: Data@456
+
+Sample 3
+•	Team Name: Cloud Ninjas
+•	Team Leader Name: Ahmed Tariq
+•	Email: ahmed.ninjas@gmail.com
+•	Project Title: Cloud-Based File Storage System
+•	Password: Ninja@789
+
+
+Register evaluator
+Afsha
+afsha123@gmail.com
+03444444444
+lahore
+BSCS
+5 years
+Afshi123@
+
+
+Awais
+awais123@gmail.com
+03555555555
+karachi
+6 Years
+awais123@
+
+
+Register Admin:
+Admin
+admin90@gmail.com
+0123456789
+qwer123@
+

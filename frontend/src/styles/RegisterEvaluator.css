@@ -1,0 +1,130 @@
+/* Page background */
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 160px); /* header-footer space adjust */
+  background: linear-gradient(to bottom right, #e3f2fd, #bbdefb);
+  font-family: "Poppins", sans-serif;
+  padding: 30px 60px 100px; /* equal spacing top-bottom */
+}
+
+.register-container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  margin: auto;
+}
+
+/* Title */
+.register-container h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.register-container .subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Message Section */
+.message {
+  background: #d1fae5;
+  color: #065f46;
+  border: 1px solid #34d399;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Form */
+.register-form {
+  text-align: left;
+}
+
+.register-form div {
+  margin-bottom: 15px;
+}
+
+.register-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.register-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0px 0px 4px rgba(59, 130, 246, 0.5);
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #2563eb, #4f46e5);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #4338ca);
+}
+
+/* Sign-in link */
+.signin-link {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+  padding-bottom: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.signin-link a {
+  color: #0066ff !important;
+  text-decoration: none;
+  font-weight: normal;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.signin-link a:hover {
+  text-decoration: underline;
+  color: #0047b3 !important;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .register-container {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  .register-container h2 {
+    font-size: 20px;
+  }
+}

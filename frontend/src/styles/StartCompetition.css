@@ -1,0 +1,100 @@
+
+.competition-wrapper {
+  background-color: #f0f6ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: calc(100vh - 0px); 
+  padding: 0;
+  margin: 0;
+}
+
+
+.competition-container {
+  width: 100%;
+  max-width: 700px;
+  padding: 40px 30px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  margin: 0; 
+}
+
+
+.competition-heading {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.competition-intro {
+  text-align: center;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+
+.competition-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.competition-form input,
+.competition-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.competition-form input:focus,
+.competition-form textarea:focus {
+  border-color: #0288d1;
+  box-shadow: 0 0 6px rgba(2, 136, 209, 0.3);
+}
+
+
+.submit-btn {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #00796b;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #00695c;
+}
+
+
+.submission-message {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 16px;
+  color: #00796b;
+  font-weight: 600;
+}
+
+
+@media (max-width: 768px) {
+  .competition-container {
+    padding: 30px 20px;
+  }
+
+  .competition-heading {
+    font-size: 24px;
+  }
+}

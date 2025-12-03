@@ -1,0 +1,124 @@
+/* Background setup */
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* ensures proper balance top-bottom */
+  background: linear-gradient(to bottom right, #e3f2fd, #bbdefb);
+  font-family: "Poppins", sans-serif;
+  padding: 40px 0;
+}
+
+/* Main form container */
+.register-container {
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Form heading */
+.register-container h2 {
+  color: #1f2937;
+  font-weight: 600;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+}
+
+/* Form design */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.register-form label {
+  color: #374151;
+  font-weight: 500;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.register-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-form input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+}
+
+/* Submit Button */
+.submit-btn {
+  background: linear-gradient(90deg, #2563eb, #4f46e5);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #4338ca);
+  transform: scale(1.03);
+}
+
+/* Message styling */
+.message {
+  margin-top: 15px;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Sign-in link */
+.signin-link {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #333;
+  padding-bottom: 20px;
+}
+
+.signin-link a {
+  color: #007bff;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.signin-link a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .register-container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}

@@ -1,0 +1,159 @@
+/* Page background */
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #e3f2fd, #bbdefb);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main container */
+.register-container {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 500px;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Brand Title */
+.brand-name {
+  color: #2563eb;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+/* Form Title */
+.register-container h2 {
+  color: #1f2937;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Form Fields */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.register-form label {
+  color: #374151;
+  font-weight: 500;
+  margin-bottom: 5px;
+  font-size: 0.95rem;
+}
+
+.register-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-form input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+}
+
+/* Submit Button */
+.submit-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #1e40af;
+  transform: scale(1.03);
+}
+
+/* Message Section */
+.message {
+  margin-top: 20px;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Existing team info */
+.existing-info {
+  background: #f0f6ff;
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 15px;
+  text-align: left;
+  border: 1px solid #bfdbfe;
+}
+
+.existing-info h3 {
+  color: #1e3a8a;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.existing-info p {
+  margin: 4px 0;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+/* Sign-in link section */
+.signin-link {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+  padding-bottom: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.signin-link a {
+  color: #0066ff !important; /* same light blue as Forgot Password */
+  text-decoration: none;
+  font-weight: normal;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.signin-link a:hover {
+  text-decoration: underline;
+  color: #0047b3 !important; /* darker blue hover */
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .register-container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+
+  .brand-name {
+    font-size: 1.6rem;
+  }
+}
